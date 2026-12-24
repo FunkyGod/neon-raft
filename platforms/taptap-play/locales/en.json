@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Neon Raft: One Minute to Noble",
+    "desc": "A 60-second vertical 3D white-water ride: paddle left and right, grab rainbow bubbles, dodge pink jellyfish, and go wild to smash obstacles. Cross 2400m before the gate closes.",
+    "howto": [
+      "Drag left or right to paddle, or use the arrow keys / A D",
+      "Collect rainbow bubbles and graze past pink jellyfish and crystal reefs to build frenzy",
+      "Tap the frenzy button or press Space to dash invincibly through obstacles",
+      "Cross the finish gate within 60 seconds; running out of time or capsizing earns a title based on distance and achievements"
+    ],
+    "hint": "Paddle left and right, grab bubbles, go frenzy",
+    "tags": ["Casual", "Arcade", "3D"]
+  },
+  "ui": {
+    "retryLevel": "Again",
+    "nextLevel": "Continue",
+    "levelProgress": "Raft {score} / {goal}",
+    "statusProgress": "Distance {score} / {goal}",
+    "demoMissed": "Capsized"
+  }
+}

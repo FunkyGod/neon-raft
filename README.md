@@ -5,6 +5,7 @@
 竖屏 3D 漂流游戏：**Three.js 渲染 + 糖果水滑梯手绘粉彩风格（Theme V4）**，亮青涂鸦水面、粉黄条纹滑道边、粉红水母群（大眼睛 + 腮红 + 微笑）、绿色圆润山丘、紫色悬崖水晶、半透明大泡泡；**Sculta 3D 资产**（粉色水母 / 水晶礁 / 终点门）经 GLB 内联进单文件，离线双击即玩，无外链资源、无网络请求。
 
 - **在线试玩**：https://neon-raft.funkygod.vip
+- **TapTap Play 社区版**：https://play.taptap.com/p/zuasw9-neon-raft
 - **开源仓库**：https://github.com/FunkyGod/neon-raft
 - **成品**：`霓虹疯流.html`（约 1.38 MB，`file://` 直接打开）
 - **构建**：`node build.mjs`（Three.js + GLTFLoader 离线包、`src/` 样式脚本、SVG 与 Sculta GLB 全部内联）
@@ -205,6 +206,8 @@ tests/
   e2e-v1-legacy.mjs           V1 历史 E2E
 tools/layout-audit.mjs        版式与可点性审计
 tools/build-pages.mjs         复制成品到 dist/index.html（Cloudflare Pages 构建命令）
+tools/build-taptap-play.mjs   生成 platforms/taptap-play/index.html（注入安全区样式与宿主桥接）
+platforms/taptap-play/        TapTap Play 社区版工程（game.json / locales / cover / bridge）
 docs/screenshots/             验收截图
 docs/                         策划评审 / 测试清单 / 平衡终审（V1 历史文档）
 ```
