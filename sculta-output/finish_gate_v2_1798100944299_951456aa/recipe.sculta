@@ -1,0 +1,7 @@
+units("m")
+def pillar(x) = revolve([(0.0,0.0),(0.62,0.02),(0.72,0.22),(0.54,0.46),(0.4,0.7),(0.38,2.9),(0.58,3.18),(0.74,3.36),(0.52,3.56),(0.0,3.6)], segs=24) | smooth(22) | move(x,0,0)
+gate_pillars = [pillar(-3.7), pillar(3.7)] | mat("pillarPink", color=(1.0,0.12,0.56), roughness=0.28, metallic=0.2, emissive=(0.35,0.02,0.18))
+gate_arch = tube(bezier([(-3.7,0,3.25),(-2.8,0,4.85),(-1.5,0,5.55),(0,0,5.8),(1.5,0,5.55),(2.8,0,4.85),(3.7,0,3.25)], 36), r=0.42) | smooth(38) | mat("archGold", color=(1.0,0.80,0.10), roughness=0.24, metallic=0.45, emissive=(0.55,0.32,0.02))
+gate_badge_outer = sphere(1.42, segs=32, rings=20) | scale(1,0.26,1) | move(0,0.06,5.3) | mat("badgeCyan", color=(0.04,0.84,1.0), roughness=0.2, metallic=0.1, emissive=(0.02,0.45,0.62))
+gate_badge_inner = sphere(1.12, segs=32, rings=20) | scale(1,0.22,1) | move(0,-0.15,5.3) | mat("badgePink", color=(1.0,0.14,0.56), roughness=0.2, emissive=(0.5,0.04,0.22))
+gate_bulbs = [sphere(0.26, segs=14, rings=8) | move(-2.2,0,5.25), sphere(0.26, segs=14, rings=8) | move(-0.85,0,5.72), sphere(0.26, segs=14, rings=8) | move(0.85,0,5.72), sphere(0.26, segs=14, rings=8) | move(2.2,0,5.25)] | mat("bulbMint", color=(0.45,1.0,0.72), roughness=0.2, emissive=(0.18,0.85,0.55))

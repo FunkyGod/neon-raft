@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 64">
+  <defs>
+    <!-- 珠光宝气：彩虹切面宝石 + 星光 -->
+    <symbol id="ico-gem" viewBox="0 0 64 64">
+      <path d="M17 17 L47 17 L56 31 L32 57 L8 31 Z" fill="#FFE600"/>
+      <path d="M17 17 L47 17 L40 31 L24 31 Z" fill="#FFF9B0"/>
+      <path d="M17 17 L24 31 L8 31 Z" fill="#FF7A1A"/>
+      <path d="M47 17 L56 31 L40 31 Z" fill="#14E5FF"/>
+      <path d="M8 31 L24 31 L32 57 Z" fill="#FF2D9B"/>
+      <path d="M24 31 L40 31 L32 57 Z" fill="#B8FF1A"/>
+      <path d="M40 31 L56 31 L32 57 Z" fill="#6A1BFF"/>
+      <path d="M22 20 L31 20 L29 27 L21 27 Z" fill="#FFFDF5" opacity="0.92"/>
+      <path d="M21 35 L27 45" fill="none" stroke="#FFFDF5" stroke-width="3" stroke-linecap="round"/>
+      <g fill="none" stroke="#170A33" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M17 17 L47 17 L56 31 L32 57 L8 31 Z" stroke-width="4.5"/>
+        <path d="M17 17 L24 31 M47 17 L40 31 M24 31 L40 31 M24 31 L32 57 M40 31 L32 57" stroke-width="3"/>
+      </g>
+      <path d="M54 1 L56.1 6.9 L62 9 L56.1 11.1 L54 17 L51.9 11.1 L46 9 L51.9 6.9 Z" fill="#FFFDF5" stroke="#170A33" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M9 5 L10.3 8.7 L14 10 L10.3 11.3 L9 15 L7.7 11.3 L4 10 L7.7 8.7 Z" fill="#FFF9B0" stroke="#170A33" stroke-width="2.4" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- 贴脸大师：闪电 + 速度线 + 小坏笑 -->
+    <symbol id="ico-near" viewBox="0 0 64 64">
+      <g fill="none" stroke-linecap="round">
+        <g stroke="#170A33" stroke-width="9.5">
+          <path d="M6 16 L40 16"/>
+          <path d="M4 30 L46 30"/>
+          <path d="M6 44 L38 44"/>
+          <path d="M8 55 L28 55"/>
+        </g>
+        <path d="M6 16 L40 16" stroke="#FFE600" stroke-width="5"/>
+        <path d="M4 30 L46 30" stroke="#14E5FF" stroke-width="5"/>
+        <path d="M6 44 L38 44" stroke="#FF2D9B" stroke-width="5"/>
+        <path d="M8 55 L28 55" stroke="#B8FF1A" stroke-width="5"/>
+      </g>
+      <path d="M38 5 L16 34 L29 34 L24 59 L48 28 L35 28 L45 5 Z" fill="#FFE600"/>
+      <path d="M24 59 L48 28 L35 28 L28.5 44 Z" fill="#FF7A1A"/>
+      <path d="M35.5 14 L25 29" fill="none" stroke="#FFFDF5" stroke-width="3" stroke-linecap="round"/>
+      <path d="M38 5 L16 34 L29 34 L24 59 L48 28 L35 28 L45 5 Z" fill="none" stroke="#170A33" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M42 46 Q51 59 59.5 45.5 Q51 53 42 46 Z" fill="#FF2D9B" stroke="#170A33" stroke-width="3.4" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- 绩效粉碎机：炸裂冲击 + 锤子砸碎 KPI 牌 -->
+    <symbol id="ico-smash" viewBox="0 0 64 64">
+      <path d="M40.0 3.0 L43.2 16.0 L51.8 9.8 L48.5 19.8 L61.9 18.9 L50.5 26.0 L59.0 32.2 L48.5 32.2 L53.5 44.6 L43.2 36.0 L40.0 46.0 L36.8 36.0 L26.5 44.6 L31.5 32.2 L21.0 32.2 L29.5 26.0 L18.1 18.9 L31.5 19.8 L28.2 9.8 L36.8 16.0 Z" fill="#FF2D9B" stroke="#170A33" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M40.0 3.0 L43.2 16.0 L51.8 9.8 L48.5 19.8 L61.9 18.9 L50.5 26.0 L59.0 32.2 L48.5 32.2 L53.5 44.6 L43.2 36.0 L40.0 46.0 L36.8 36.0 L26.5 44.6 L31.5 32.2 L21.0 32.2 L29.5 26.0 L18.1 18.9 L31.5 19.8 L28.2 9.8 L36.8 16.0 Z" fill="#FFFDF5" transform="translate(40 26) scale(0.66) translate(-40 -26)"/>
+      <g transform="rotate(-3 22 44)">
+        <path d="M3 33 L38 31 L37 35 L42 38 L38.5 42 L42.5 46 L38 50 L40 57 L7 58 Z" fill="#FFE600"/>
+        <path d="M6 51 L37 50 L37.5 56 L8 57.5 Z" fill="#FF7A1A"/>
+        <g fill="none" stroke="#170A33" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 36 V49"/>
+          <path d="M10 42.5 L15.5 36 M10 43 L16 49"/>
+          <path d="M19 36 H23.5 Q27 36 27 39.5 Q27 43 23.5 43 H19"/>
+          <path d="M19 36 V49"/>
+          <path d="M31.5 36 V49"/>
+        </g>
+        <path d="M41.5 38.5 L36.5 40 L38 44 L36.5 48" fill="none" stroke="#170A33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M3 33 L38 31 L37 35 L42 38 L38.5 42 L42.5 46 L38 50 L40 57 L7 58 Z" fill="none" stroke="#170A33" stroke-width="4.5" stroke-linejoin="round"/>
+      </g>
+      <path d="M1.5 53 L7 50 L6 58.5 Z" fill="#FFE600" stroke="#170A33" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M36 18 L58 6" fill="none" stroke="#170A33" stroke-width="10" stroke-linecap="round"/>
+      <path d="M36 18 L58 6" fill="none" stroke="#FF2D9B" stroke-width="5.2" stroke-linecap="round"/>
+      <g transform="rotate(61 36 18)">
+        <rect x="23" y="11.75" width="26" height="12.5" rx="3.5" fill="#14E5FF"/>
+        <rect x="26.5" y="14.25" width="14" height="3" rx="1.5" fill="#FFFDF5" opacity="0.9"/>
+        <rect x="23" y="11.75" width="26" height="12.5" rx="3.5" fill="none" stroke="#170A33" stroke-width="4.5" stroke-linejoin="round"/>
+      </g>
+    </symbol>
+
+    <!-- 琉璃不坏：反光玻璃盾牌 + 细裂纹 -->
+    <symbol id="ico-clean" viewBox="0 0 64 64">
+      <path d="M32 4 L55 10 V30 C55 44 45 53 32 60 C19 53 9 44 9 30 V10 Z" fill="#14E5FF"/>
+      <path d="M32 4 L55 10 V30 C55 44 45 53 32 60 Z" fill="#6A1BFF"/>
+      <path d="M32 4 L9 10 V30 C9 42 16 50 26 56 Z" fill="#14E5FF"/>
+      <path d="M15 17 V29 C15 38 19 45 25 50" fill="none" stroke="#FFFDF5" stroke-width="4" stroke-linecap="round"/>
+      <path d="M21 13 L27 11.5" fill="none" stroke="#FFFDF5" stroke-width="3" stroke-linecap="round"/>
+      <path d="M49 16 V26" fill="none" stroke="#FFFDF5" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+      <g fill="none" stroke="#170A33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M26 8 L29 20 L24 25 L28 32 L25 37"/>
+        <path d="M29 20 L35 17"/>
+        <path d="M46 24 L43 30 L46 35"/>
+      </g>
+      <path d="M32 4 L55 10 V30 C55 44 45 53 32 60 C19 53 9 44 9 30 V10 Z" fill="none" stroke="#170A33" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M53 2 L54.9 7.1 L60 9 L54.9 10.9 L53 16 L51.1 10.9 L46 9 L51.1 7.1 Z" fill="#FFFDF5" stroke="#170A33" stroke-width="2.6" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#a9d4ff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="霓虹疯流 3D：60 秒竖屏卡通涂鸦激流挑战。左右划动双桨冲过终点门，戳破半透明虹彩泡泡、躲开粉色水母；冲不到就按距离和成就发配称号——最低牛马失败者🥴。">
+  <title>霓虹疯流 · 一分钟高贵</title>
+  <link rel="icon" id="favicon" href="__FAVICON__">
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+<!--__SVG_SPRITE__-->
+<div id="stage" class="stage" data-state="title">
+  <canvas id="game" aria-label="霓虹疯流 3D 俯冲激流游戏画面，左右拖动屏幕或使用左右方向键划动双桨"></canvas>
+  <canvas id="fxTop" aria-hidden="true"></canvas>
+  <div class="fx-grain" aria-hidden="true"></div>
+  <div class="fx-vignette" aria-hidden="true"></div>
+  <div class="fx-ink" aria-hidden="true"></div>
+
+  <!-- 游戏 HUD -->
+  <section id="hud" class="hud is-off" aria-label="游戏状态">
+    <div class="hud-top">
+      <div class="timer" id="timerBox">
+        <span class="micro">闸门关闭</span>
+        <strong id="timeVal">60.00</strong>
+      </div>
+      <div class="hud-meta">
+        <div class="dist"><b id="distVal">0</b><span> / 2400m</span></div>
+        <div class="speed"><span id="speedVal">0</span> km/h</div>
+      </div>
+      <div class="hud-btns">
+        <button id="muteBtn" class="icon-btn" type="button" aria-label="关闭音效">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 9v6h3l5 4V5L7 9H4z" fill="currentColor" stroke="none"/>
+            <path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.7 6a8.5 8.5 0 0 1 0 12"/>
+            <path class="mute-slash" d="M4.5 4.5l15 15"/>
+          </svg>
+        </button>
+        <button id="pauseBtn" class="icon-btn" type="button" aria-label="暂停游戏">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true">
+      <div class="progress-track"><i id="progressFill"></i></div>
+      <div class="progress-head" id="progressHead"></div>
+      <div class="progress-flag">🏁</div>
+    </div>
+    <div class="hud-pills">
+      <div class="hull" id="hull" aria-label="船体 4/4"><span>♥</span><span>♥</span><span>♥</span><span>♥</span></div>
+      <div class="pill"><i class="gem-ico"></i>泡泡 <b id="gemVal">0</b></div>
+      <div class="pill"><span class="pill-ico">⚡</span>擦身 <b id="nearVal">0</b></div>
+    </div>
+  </section>
+
+  <div id="dragHint" class="drag-hint is-off" aria-hidden="true">
+    <span class="hand">↔</span><span>左右拖动 / A·D 划桨</span>
+  </div>
+
+  <button id="boostBtn" class="boost-btn is-off" type="button" aria-label="开疯喷射">
+    <span class="boost-core">
+      <span class="boost-label" id="boostLabel">开疯</span>
+      <span class="boost-sub" id="boostSub">55%</span>
+    </span>
+  </button>
+
+  <div id="countdown" class="countdown is-off" aria-live="polite">
+    <div id="countText" class="count-text">3</div>
+    <div id="countSub" class="count-sub">闸门即将关闭</div>
+  </div>
+
+  <!-- 封面 -->
+  <section id="cover" class="cover" aria-label="游戏封面">
+    <header class="cover-head">
+      <span class="notice-pill"><i></i>漂流管理局 · 紧急通告 001</span>
+      <span class="notice-no">汛期 07</span>
+    </header>
+
+    <div class="cover-copy">
+      <div class="kicker">3D 俯冲 · 60 秒 · 2400 米终点</div>
+      <h1 class="logo" aria-label="霓虹疯流"><span class="logo-a">霓虹</span><span class="logo-b">疯流</span></h1>
+      <div class="subtitle-row">
+        <div class="subtitle">一分钟高贵</div>
+        <div class="sub-en">ONE MINUTE<br>TO NOBLE</div>
+      </div>
+      <p class="pitch">你是牛马，也是自己的船长。<br><b>60 秒内冲过终点</b>才算高贵通关；<br>左右划双桨，抢虹彩泡泡、躲粉水母；<br>最低？<b>牛马失败者🥴</b>。</p>
+    </div>
+
+    <div id="heroGap" class="hero-gap" aria-hidden="true">
+      <span class="hero-tag tag-1">高贵号 · 船长阿贵</span>
+      <span class="hero-tag tag-2">我命由我不由 KPI</span>
+    </div>
+
+    <div class="cover-bottom">
+      <div class="how-row" aria-label="玩法提示">
+        <span><b>①</b> 左右划双桨</span>
+        <span><b>②</b> 抢虹彩泡泡</span>
+        <span><b>③</b> 开疯撞绩效</span>
+      </div>
+      <button id="startBtn" class="btn btn-primary" type="button"><span>高贵启程</span><i>▶</i></button>
+      <div class="cover-foot">
+        <div class="ladder-mini">
+          <span>最差 <b>牛马失败者🥴</b></span><i>→</i><span>最好 <b>天选高贵种👑</b></span>
+        </div>
+        <div id="bestLine" class="best-line">本机暂无漂流记录 · 第一舟由你划</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 暂停 -->
+  <section id="pause" class="overlay is-off" aria-label="暂停" aria-hidden="true">
+    <div class="pause-card">
+      <div class="micro">闸门计时已暂停</div>
+      <h2>喘口气<span>高贵不差这一秒</span></h2>
+      <button id="resumeBtn" class="btn btn-primary" type="button"><span>继续漂</span><i>▶</i></button>
+      <div class="pause-row">
+        <button id="restartBtn" class="btn btn-ghost" type="button">重新开始</button>
+        <button id="pauseHomeBtn" class="btn btn-ghost" type="button">回到封面</button>
+      </div>
+      <button id="pauseMuteBtn" class="text-btn" type="button">音效：开</button>
+    </div>
+  </section>
+
+  <!-- 结算 -->
+  <section id="result" class="overlay result-overlay is-off" aria-label="漂流价值鉴定" aria-hidden="true">
+    <article class="report" id="report">
+      <div class="report-stripe" aria-hidden="true"></div>
+      <div class="report-top"><span>漂流管理局 · 鉴定书</span><span id="reportNo">NO. 0007</span></div>
+
+      <div class="report-hero">
+        <div class="report-headline">
+          <div id="resultKicker" class="result-kicker">时间到！闸门已关</div>
+          <h2 id="resultTitle" class="result-title">牛马失败者<span>🥴</span></h2>
+          <p id="resultLine" class="result-line">纯血牛马，建议回工位继续拉磨。</p>
+        </div>
+        <div class="stamp-wrap">
+          <svg class="report-stamp" viewBox="0 0 160 160" aria-hidden="true"><use id="reportStampUse" href="#stamp-fail"></use></svg>
+          <div class="grade-stamp grade-F" id="gradeStamp"><span id="gradeLetter">F</span><small>评级</small></div>
+        </div>
+      </div>
+
+      <div class="report-stats">
+        <div><span>漂流距离</span><b id="resDist">0<small>m</small></b></div>
+        <div><span id="resTimeLabel">剩余时间</span><b id="resTime">0.00<small>s</small></b></div>
+        <div class="value-cell"><span>漂流价值</span><b id="resValue">0</b></div>
+      </div>
+      <div id="resFormula" class="formula">距离 0 + 成就 0 × 70 = 0</div>
+      <div id="nextTier" class="next-tier">再前进 450m，就能摆脱牛马。</div>
+
+      <div class="ach-head"><span>成就清单</span><small>每个 +70 价值</small></div>
+      <div id="achGrid" class="ach-grid"></div>
+
+      <div class="report-actions">
+        <button id="againBtn" class="btn btn-primary" type="button"><span>再疯一次</span><i>↻</i></button>
+        <button id="homeBtn" class="btn btn-ghost" type="button">回到封面</button>
+      </div>
+      <div class="report-foot">
+        <button id="copyBtn" class="text-btn" type="button">复制战绩</button>
+        <button id="resultMuteBtn" class="text-btn" type="button">音效：开</button>
+      </div>
+    </article>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</div>
+
+<div class="rotate-gate" role="status" aria-live="polite">
+  <div class="rotate-card">
+    <div class="rotate-phone" aria-hidden="true">▯</div>
+    <h2>请竖屏游玩</h2>
+    <p>高贵不横着来。把手机转回竖屏，再继续冲。</p>
+  </div>
+</div>
+
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

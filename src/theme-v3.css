@@ -1,0 +1,69 @@
+/* ==========================================================================
+   《霓虹疯流》Theme V3 — Three.js 3D 俯冲激流增补层
+   加载于 src/style.css、src/theme-v2.css 之后。
+   ========================================================================== */
+
+.fx-vignette {
+  background:
+    radial-gradient(ellipse at 50% 44%, transparent 56%, rgba(4, 3, 18, .5) 100%),
+    linear-gradient(180deg, rgba(6, 4, 22, .12), transparent 16%, transparent 84%, rgba(4, 3, 18, .26));
+}
+
+/* 漫画分镜黑墨边框 + 半调网点角落，给 3D 画面加一层 2D 涂鸦印刷感 */
+.fx-ink {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  box-shadow:
+    inset 0 0 0 3px rgba(13, 6, 38, .88),
+    inset 0 0 0 4.5px rgba(255, 45, 155, .28),
+    inset 0 0 22px rgba(13, 6, 38, .32);
+}
+.fx-ink::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .5;
+  mix-blend-mode: screen;
+  background:
+    radial-gradient(circle, rgba(255, 230, 0, .62) 0 1.5px, transparent 2.1px) 0 0 / 11px 11px,
+    radial-gradient(circle, rgba(20, 229, 255, .55) 0 1.5px, transparent 2.1px) 5px 5px / 11px 11px;
+  -webkit-mask-image:
+    radial-gradient(ellipse 120px 150px at 0% 0%, #000 0%, rgba(0,0,0,.55) 45%, transparent 74%),
+    radial-gradient(ellipse 140px 190px at 100% 100%, #000 0%, rgba(0,0,0,.55) 45%, transparent 72%),
+    radial-gradient(ellipse 100px 110px at 100% 0%, rgba(0,0,0,.5) 0%, transparent 70%),
+    radial-gradient(ellipse 110px 120px at 0% 100%, rgba(0,0,0,.45) 0%, transparent 70%);
+  mask-image:
+    radial-gradient(ellipse 120px 150px at 0% 0%, #000 0%, rgba(0,0,0,.55) 45%, transparent 74%),
+    radial-gradient(ellipse 140px 190px at 100% 100%, #000 0%, rgba(0,0,0,.55) 45%, transparent 72%),
+    radial-gradient(ellipse 100px 110px at 100% 0%, rgba(0,0,0,.5) 0%, transparent 70%),
+    radial-gradient(ellipse 110px 120px at 0% 100%, rgba(0,0,0,.45) 0%, transparent 70%);
+}
+
+.fx-grain {
+  opacity: .07;
+  background-size: 4px 4px;
+}
+
+/* 3D 场景上的 HUD 玻璃底板加深一档，保证亮蓝水面上的可读性 */
+.hud .timer,
+.hud .hud-meta {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, .2) inset,
+    0 8px 22px rgba(4, 2, 18, .5),
+    0 2px 0 rgba(4, 2, 18, .8);
+}
+
+/* 320px 小屏玩法行保持单行不挤压 */
+@media (max-width: 360px) {
+  .how-row {
+    gap: 4px;
+  }
+  .how-row span {
+    font-size: 9.5px;
+    padding-left: 3px;
+    padding-right: 3px;
+    letter-spacing: 0;
+  }
+}

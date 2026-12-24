@@ -1,0 +1,865 @@
+{
+  "engine": "0.4.7",
+  "unit": "m",
+  "scene": true,
+  "assets": [],
+  "observation": {
+    "ok": true,
+    "boolean_approximate": false,
+    "elapsed_ms": 40.81,
+    "parts": {
+      "jelly_bell": {
+        "verts": 242,
+        "edges": 528,
+        "faces": 288,
+        "tris": 480,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 3.839763135414463,
+        "volume": 3.839763135414463,
+        "surface_area": 12.44205557552113,
+        "bbox_min": [
+          -1.12,
+          -1.12,
+          0.26
+        ],
+        "bbox_max": [
+          1.12,
+          1.12,
+          1.66
+        ],
+        "size": [
+          2.24,
+          2.24,
+          1.4
+        ],
+        "tags": {
+          "cap": 96,
+          "profile": 192
+        }
+      },
+      "jelly_core": {
+        "verts": 362,
+        "edges": 744,
+        "faces": 384,
+        "tris": 720,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.2127009985700865,
+        "volume": 0.2127009985700865,
+        "surface_area": 1.7693001189344715,
+        "bbox_min": [
+          -0.42,
+          -0.42,
+          0.326
+        ],
+        "bbox_max": [
+          0.42,
+          0.42,
+          0.9139999999999999
+        ],
+        "size": [
+          0.84,
+          0.84,
+          0.5879999999999999
+        ],
+        "tags": {
+          "surface": 384
+        }
+      },
+      "jelly_rim": {
+        "verts": 768,
+        "edges": 1536,
+        "faces": 768,
+        "tris": 1536,
+        "euler": 0,
+        "genus": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.1302669541325164,
+        "volume": 0.1302669541325164,
+        "surface_area": 3.1285074301129914,
+        "bbox_min": [
+          -1.025,
+          -1.025,
+          0.435
+        ],
+        "bbox_max": [
+          1.025,
+          1.025,
+          0.605
+        ],
+        "size": [
+          2.05,
+          2.05,
+          0.16999999999999998
+        ],
+        "tags": {
+          "surface": 768
+        }
+      },
+      "jelly_spot_1": {
+        "verts": 146,
+        "edges": 304,
+        "faces": 160,
+        "tris": 288,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.008155267119995339,
+        "volume": 0.008155267119995339,
+        "surface_area": 0.21575526603603154,
+        "bbox_min": [
+          0.29000000000000004,
+          -0.78,
+          1.1199999999999999
+        ],
+        "bbox_max": [
+          0.61,
+          -0.45999999999999996,
+          1.28
+        ],
+        "size": [
+          0.31999999999999995,
+          0.32000000000000006,
+          0.16000000000000014
+        ],
+        "tags": {
+          "surface": 160
+        }
+      },
+      "jelly_spot_2": {
+        "verts": 146,
+        "edges": 304,
+        "faces": 160,
+        "tris": 288,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.011611698692337151,
+        "volume": 0.011611698692337151,
+        "surface_area": 0.2730652585768525,
+        "bbox_min": [
+          -0.6799999999999999,
+          -0.74,
+          1.0499999999999998
+        ],
+        "bbox_max": [
+          -0.32,
+          -0.38000000000000006,
+          1.23
+        ],
+        "size": [
+          0.35999999999999993,
+          0.35999999999999993,
+          0.18000000000000016
+        ],
+        "tags": {
+          "surface": 160
+        }
+      },
+      "jelly_spot_3": {
+        "verts": 146,
+        "edges": 304,
+        "faces": 160,
+        "tris": 288,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.005463391840153132,
+        "volume": 0.005463391840153132,
+        "surface_area": 0.1651876255588369,
+        "bbox_min": [
+          -0.14,
+          -0.88,
+          0.9299999999999999
+        ],
+        "bbox_max": [
+          0.14,
+          -0.6,
+          1.07
+        ],
+        "size": [
+          0.28,
+          0.28,
+          0.14000000000000012
+        ],
+        "tags": {
+          "surface": 160
+        }
+      },
+      "jelly_spot_4": {
+        "verts": 146,
+        "edges": 304,
+        "faces": 160,
+        "tris": 288,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.006719733039546945,
+        "volume": 0.006719733039546945,
+        "surface_area": 0.1896286517894801,
+        "bbox_min": [
+          0.47,
+          0.11000000000000001,
+          1.205
+        ],
+        "bbox_max": [
+          0.77,
+          0.41000000000000003,
+          1.355
+        ],
+        "size": [
+          0.30000000000000004,
+          0.30000000000000004,
+          0.1499999999999999
+        ],
+        "tags": {
+          "surface": 160
+        }
+      },
+      "jelly_spot_5": {
+        "verts": 146,
+        "edges": 304,
+        "faces": 160,
+        "tris": 288,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0043742973297435876,
+        "volume": 0.0043742973297435876,
+        "surface_area": 0.14243218734409904,
+        "bbox_min": [
+          -0.47000000000000003,
+          0.49,
+          1.235
+        ],
+        "bbox_max": [
+          -0.21000000000000002,
+          0.75,
+          1.365
+        ],
+        "size": [
+          0.26,
+          0.26,
+          0.1299999999999999
+        ],
+        "tags": {
+          "surface": 160
+        }
+      },
+      "jelly_tentacle_1": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0220616941753958,
+        "volume": 0.0220616941753958,
+        "surface_area": 0.728117583977819,
+        "bbox_min": [
+          0.5073711417135754,
+          0.04395586533503092,
+          -1.2634506033469124
+        ],
+        "bbox_max": [
+          1.0201489195548568,
+          0.3434507311835218,
+          0.45353928117875786
+        ],
+        "size": [
+          0.5127777778412813,
+          0.2994948658484909,
+          1.7169898845256704
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_2": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0174901625449277,
+        "volume": 0.0174901625449277,
+        "surface_area": 0.5824930361312076,
+        "bbox_min": [
+          0.16570168446239103,
+          0.5600141380421689,
+          -0.9557965779994257
+        ],
+        "bbox_max": [
+          0.4635659203308718,
+          0.7670797304362038,
+          0.42952658075617783
+        ],
+        "size": [
+          0.29786423586848076,
+          0.20706559239403488,
+          1.3853231587556036
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_3": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.024972799146840207,
+        "volume": 0.024972799146840207,
+        "surface_area": 0.8208498189196582,
+        "bbox_min": [
+          -0.25769213874699104,
+          0.7102247107218838,
+          -1.4670846733120073
+        ],
+        "bbox_max": [
+          0.1978095121338553,
+          1.2114856313256028,
+          0.45051994506154147
+        ],
+        "size": [
+          0.4555016508808464,
+          0.5012609206037191,
+          1.9176046183735487
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_4": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.01939598127553503,
+        "volume": 0.01939598127553503,
+        "surface_area": 0.643202228007427,
+        "bbox_min": [
+          -0.6253693482664003,
+          0.20169830136911468,
+          -1.1056909056808737
+        ],
+        "bbox_max": [
+          -0.43654775589928957,
+          0.5143873498242978,
+          0.4219412636498542
+        ],
+        "size": [
+          0.18882159236711077,
+          0.3126890484551831,
+          1.5276321693307278
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_5": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.02568831243531308,
+        "volume": 0.02568831243531308,
+        "surface_area": 0.8436422455142075,
+        "bbox_min": [
+          -1.1220021031496035,
+          -0.09084786765282515,
+          -1.5597586937334018
+        ],
+        "bbox_max": [
+          -0.68164904774198,
+          0.2934766907080524,
+          0.4486917716454922
+        ],
+        "size": [
+          0.4403530554076235,
+          0.38432455836087753,
+          2.008450465378894
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_6": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.018883430580242288,
+        "volume": 0.018883430580242288,
+        "surface_area": 0.6268751041277607,
+        "bbox_min": [
+          -0.5768044309910472,
+          -0.5542512455265756,
+          -1.0598710915860152
+        ],
+        "bbox_max": [
+          -0.2501506752611148,
+          -0.33231285444493264,
+          0.42119365118243257
+        ],
+        "size": [
+          0.3266537557299324,
+          0.22193839108164293,
+          1.4810647427684478
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_7": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.02360970382448689,
+        "volume": 0.02360970382448689,
+        "surface_area": 0.7774288921854802,
+        "bbox_min": [
+          -0.538463476099047,
+          -1.11109703705806,
+          -1.3665041735358983
+        ],
+        "bbox_max": [
+          -0.0613120462571899,
+          -0.7134304181401301,
+          0.4523698175229374
+        ],
+        "size": [
+          0.4771514298418571,
+          0.39766661891792987,
+          1.8188739910588356
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_8": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.020018287826877673,
+        "volume": 0.020018287826877673,
+        "surface_area": 0.6630255864541411,
+        "bbox_min": [
+          0.28110569586779727,
+          -0.6953804566658763,
+          -1.154948547178322
+        ],
+        "bbox_max": [
+          0.534256115035991,
+          -0.41682104169788514,
+          0.4230419898047651
+        ],
+        "size": [
+          0.25315041916819375,
+          0.2785594149679912,
+          1.577990536983087
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      },
+      "jelly_tentacle_9": {
+        "verts": 228,
+        "edges": 444,
+        "faces": 218,
+        "tris": 452,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.024325083527305908,
+        "volume": 0.024325083527305908,
+        "surface_area": 0.8002170634555539,
+        "bbox_min": [
+          0.530360739134559,
+          -0.6700818775610647,
+          -1.415906445014993
+        ],
+        "bbox_max": [
+          0.9023342555960882,
+          -0.13867125713393919,
+          0.45383910980544057
+        ],
+        "size": [
+          0.3719735164615292,
+          0.5314106204271256,
+          1.8697455548204336
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 216
+        }
+      }
+    },
+    "diff": "+jelly_bell (vol=3.840); +jelly_core (vol=0.213); +jelly_rim (vol=0.130); +jelly_spot_1 (vol=0.00816); +jelly_spot_2 (vol=0.012); +jelly_spot_3 (vol=0.00546); +jelly_spot_4 (vol=0.00672); +jelly_spot_5 (vol=0.00437); +jelly_tentacle_1 (vol=0.022); +jelly_tentacle_2 (vol=0.017); +jelly_tentacle_3 (vol=0.025); +jelly_tentacle_4 (vol=0.019); +jelly_tentacle_5 (vol=0.026); +jelly_tentacle_6 (vol=0.019); +jelly_tentacle_7 (vol=0.024); +jelly_tentacle_8 (vol=0.020); +jelly_tentacle_9 (vol=0.024)",
+    "warnings": [],
+    "text": "OK [40.81ms] parts=17\n- jelly_bell: V=242 F=288 WT=ok NM=0 B=0 g=0 vol=3.840 bbox=[-1.12,-1.12,0.26]..[1.12,1.12,1.66] size=[2.24,2.24,1.40]\n  tags: cap(96) profile(192)\n- jelly_core: V=362 F=384 WT=ok NM=0 B=0 g=0 vol=0.213 bbox=[-0.42,-0.42,0.33]..[0.42,0.42,0.91] size=[0.84,0.84,0.59]\n  tags: surface(384)\n- jelly_rim: V=768 F=768 WT=ok NM=0 B=0 g=1 vol=0.130 bbox=[-1.02,-1.02,0.43]..[1.02,1.02,0.60] size=[2.05,2.05,0.17]\n  tags: surface(768)\n- jelly_spot_1: V=146 F=160 WT=ok NM=0 B=0 g=0 vol=0.00816 bbox=[0.29,-0.78,1.12]..[0.61,-0.46,1.28] size=[0.32,0.32,0.16]\n  tags: surface(160)\n- jelly_spot_2: V=146 F=160 WT=ok NM=0 B=0 g=0 vol=0.012 bbox=[-0.68,-0.74,1.05]..[-0.32,-0.38,1.23] size=[0.36,0.36,0.18]\n  tags: surface(160)\n- jelly_spot_3: V=146 F=160 WT=ok NM=0 B=0 g=0 vol=0.00546 bbox=[-0.14,-0.88,0.93]..[0.14,-0.60,1.07] size=[0.28,0.28,0.14]\n  tags: surface(160)\n- jelly_spot_4: V=146 F=160 WT=ok NM=0 B=0 g=0 vol=0.00672 bbox=[0.47,0.11,1.21]..[0.77,0.41,1.35] size=[0.30,0.30,0.15]\n  tags: surface(160)\n- jelly_spot_5: V=146 F=160 WT=ok NM=0 B=0 g=0 vol=0.00437 bbox=[-0.47,0.49,1.24]..[-0.21,0.75,1.36] size=[0.26,0.26,0.13]\n  tags: surface(160)\n- jelly_tentacle_1: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.022 bbox=[0.51,0.04,-1.26]..[1.02,0.34,0.45] size=[0.51,0.30,1.72]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_2: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.017 bbox=[0.17,0.56,-0.96]..[0.46,0.77,0.43] size=[0.30,0.21,1.39]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_3: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.025 bbox=[-0.26,0.71,-1.47]..[0.20,1.21,0.45] size=[0.46,0.50,1.92]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_4: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.019 bbox=[-0.63,0.20,-1.11]..[-0.44,0.51,0.42] size=[0.19,0.31,1.53]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_5: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.026 bbox=[-1.12,-0.09,-1.56]..[-0.68,0.29,0.45] size=[0.44,0.38,2.01]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_6: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.019 bbox=[-0.58,-0.55,-1.06]..[-0.25,-0.33,0.42] size=[0.33,0.22,1.48]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_7: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.024 bbox=[-0.54,-1.11,-1.37]..[-0.06,-0.71,0.45] size=[0.48,0.40,1.82]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_8: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[0.28,-0.70,-1.15]..[0.53,-0.42,0.42] size=[0.25,0.28,1.58]\n  tags: cap_end(1) cap_start(1) tube(216)\n- jelly_tentacle_9: V=228 F=218 WT=ok NM=0 B=0 g=0 vol=0.024 bbox=[0.53,-0.67,-1.42]..[0.90,-0.14,0.45] size=[0.37,0.53,1.87]\n  tags: cap_end(1) cap_start(1) tube(216)\ndiff: +jelly_bell (vol=3.840); +jelly_core (vol=0.213); +jelly_rim (vol=0.130); +jelly_spot_1 (vol=0.00816); +jelly_spot_2 (vol=0.012); +jelly_spot_3 (vol=0.00546); +jelly_spot_4 (vol=0.00672); +jelly_spot_5 (vol=0.00437); +jelly_tentacle_1 (vol=0.022); +jelly_tentacle_2 (vol=0.017); +jelly_tentacle_3 (vol=0.025); +jelly_tentacle_4 (vol=0.019); +jelly_tentacle_5 (vol=0.026); +jelly_tentacle_6 (vol=0.019); +jelly_tentacle_7 (vol=0.024); +jelly_tentacle_8 (vol=0.020); +jelly_tentacle_9 (vol=0.024)"
+  },
+  "lint": {
+    "clean": false,
+    "contacts": [
+      {
+        "a": "jelly_bell",
+        "b": "jelly_core",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_rim",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_spot_1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_spot_2",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_spot_3",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_spot_4",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_spot_5",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_2",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_3",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_4",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_5",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_6",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_7",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_8",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jelly_bell",
+        "b": "jelly_tentacle_9",
+        "kind": "Intersecting",
+        "min_distance": 0
+      }
+    ],
+    "critique": "lint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_core: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_rim: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_spot_1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_spot_2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_spot_3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_spot_4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_spot_5: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_5: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_6: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_7: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_8: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jelly_bell<->jelly_tentacle_9: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "findings": [
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_core",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_rim",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_spot_1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_spot_2",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_spot_3",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_spot_4",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_spot_5",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_2",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_3",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_4",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_5",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_6",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_7",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_8",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jelly_bell<->jelly_tentacle_9",
+        "severity": "warn"
+      }
+    ],
+    "text": "LINT: 16 finding(s)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_core: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_rim: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_spot_1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_spot_2: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_spot_3: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_spot_4: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_spot_5: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_2: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_3: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_4: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_5: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_6: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_7: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_8: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jelly_bell<->jelly_tentacle_9: parts volumetrically interpenetrate (add clearance or boolean-union)\ncontacts: jelly_bell<->jelly_core=INTERSECTING, jelly_bell<->jelly_rim=INTERSECTING, jelly_bell<->jelly_spot_1=INTERSECTING, jelly_bell<->jelly_spot_2=INTERSECTING, jelly_bell<->jelly_spot_3=INTERSECTING, jelly_bell<->jelly_spot_4=INTERSECTING, jelly_bell<->jelly_spot_5=INTERSECTING, jelly_bell<->jelly_tentacle_1=INTERSECTING, jelly_bell<->jelly_tentacle_2=INTERSECTING, jelly_bell<->jelly_tentacle_3=INTERSECTING, jelly_bell<->jelly_tentacle_4=INTERSECTING, jelly_bell<->jelly_tentacle_5=INTERSECTING, jelly_bell<->jelly_tentacle_6=INTERSECTING, jelly_bell<->jelly_tentacle_7=INTERSECTING, jelly_bell<->jelly_tentacle_8=INTERSECTING, jelly_bell<->jelly_tentacle_9=INTERSECTING"
+  }
+}

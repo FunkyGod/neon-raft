@@ -1,0 +1,180 @@
+{
+  "engine": "0.4.7",
+  "unit": "m",
+  "scene": true,
+  "assets": [],
+  "observation": {
+    "ok": true,
+    "boolean_approximate": false,
+    "elapsed_ms": 31.07,
+    "parts": {
+      "crystal_cyan": {
+        "verts": 96,
+        "edges": 198,
+        "faces": 108,
+        "tris": 180,
+        "euler": 6,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 3,
+        "signed_volume": 0.5027197471777246,
+        "volume": 0.5027197471777246,
+        "surface_area": 5.670235900414531,
+        "bbox_min": [
+          -1.06,
+          -0.345166604983954,
+          0.04
+        ],
+        "bbox_max": [
+          1.1,
+          0.8051666049839541,
+          1.7140000000000002
+        ],
+        "size": [
+          2.16,
+          1.1503332099679082,
+          1.6740000000000002
+        ],
+        "tags": {
+          "cap": 36,
+          "profile": 72
+        }
+      },
+      "crystal_pink": {
+        "verts": 239,
+        "edges": 717,
+        "faces": 478,
+        "tris": 478,
+        "euler": 0,
+        "genus": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2.866246662155868,
+        "volume": 2.866246662155868,
+        "surface_area": 16.03280377998567,
+        "bbox_min": [
+          -0.98,
+          -0.6598076211353316,
+          0.04
+        ],
+        "bbox_max": [
+          0.96,
+          0.5264101615137755,
+          3.2800000000000002
+        ],
+        "size": [
+          1.94,
+          1.1862177826491072,
+          3.24
+        ],
+        "tags": {
+          "cap": 92,
+          "profile": 386
+        }
+      },
+      "crystal_rock": {
+        "verts": 182,
+        "edges": 380,
+        "faces": 200,
+        "tris": 360,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.6766478033857056,
+        "volume": 0.6766478033857056,
+        "surface_area": 5.5426593520607925,
+        "bbox_min": [
+          -0.9974999999999999,
+          -0.8075,
+          -0.10899999999999999
+        ],
+        "bbox_max": [
+          0.9974999999999999,
+          0.8075,
+          0.309
+        ],
+        "size": [
+          1.9949999999999999,
+          1.615,
+          0.418
+        ],
+        "tags": {
+          "surface": 200
+        }
+      }
+    },
+    "diff": "+crystal_cyan (vol=0.503); +crystal_pink (vol=2.866); +crystal_rock (vol=0.677)",
+    "warnings": [],
+    "text": "OK [31.07ms] parts=3\n- crystal_cyan: V=96 F=108 WT=ok NM=0 B=0 g=0 vol=0.503 bbox=[-1.06,-0.35,0.04]..[1.10,0.81,1.71] size=[2.16,1.15,1.67]\n  tags: cap(36) profile(72)\n- crystal_pink: V=239 F=478 WT=ok NM=0 B=0 g=1 vol=2.866 bbox=[-0.98,-0.66,0.04]..[0.96,0.53,3.28] size=[1.94,1.19,3.24]\n  tags: cap(92) profile(386)\n- crystal_rock: V=182 F=200 WT=ok NM=0 B=0 g=0 vol=0.677 bbox=[-1.00,-0.81,-0.11]..[1.00,0.81,0.31] size=[1.99,1.61,0.42]\n  tags: surface(200)\ndiff: +crystal_cyan (vol=0.503); +crystal_pink (vol=2.866); +crystal_rock (vol=0.677)"
+  },
+  "lint": {
+    "clean": false,
+    "contacts": [
+      {
+        "a": "crystal_cyan",
+        "b": "crystal_pink",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "crystal_cyan",
+        "b": "crystal_rock",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "crystal_pink",
+        "b": "crystal_rock",
+        "kind": "Intersecting",
+        "min_distance": 0
+      }
+    ],
+    "critique": "lint[WARN|FLOATING_SHELL]: crystal_cyan: 3 disconnected shells in one part (overlap/union or split into named parts)\nlint[WARN|PART_INTERSECTION]: crystal_cyan<->crystal_pink: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: crystal_cyan<->crystal_rock: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: crystal_pink<->crystal_rock: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "findings": [
+      {
+        "code": "FLOATING_SHELL",
+        "message": "3 disconnected shells in one part (overlap/union or split into named parts)",
+        "part": "crystal_cyan",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "crystal_cyan<->crystal_pink",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "crystal_cyan<->crystal_rock",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "crystal_pink<->crystal_rock",
+        "severity": "warn"
+      }
+    ],
+    "text": "LINT: 4 finding(s)\n- [WARN|FLOATING_SHELL] crystal_cyan: 3 disconnected shells in one part (overlap/union or split into named parts)\n- [WARN|PART_INTERSECTION] crystal_cyan<->crystal_pink: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] crystal_cyan<->crystal_rock: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] crystal_pink<->crystal_rock: parts volumetrically interpenetrate (add clearance or boolean-union)\ncontacts: crystal_cyan<->crystal_pink=INTERSECTING, crystal_cyan<->crystal_rock=INTERSECTING, crystal_pink<->crystal_rock=INTERSECTING"
+  }
+}

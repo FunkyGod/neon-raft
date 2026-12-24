@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="292" viewBox="0 0 240 292" role="img" aria-label="高贵号上的独角牛马阿贵">
+  <defs>
+    <linearGradient id="hull" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF3BA7"/>
+      <stop offset="0.55" stop-color="#FF2D8F"/>
+      <stop offset="1" stop-color="#FF6B1A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB000"/>
+      <stop offset="0.55" stop-color="#FFE600"/>
+      <stop offset="1" stop-color="#FFF9B0"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#170A33"/>
+      <stop offset="1" stop-color="#34116E"/>
+    </linearGradient>
+    <clipPath id="hullClip">
+      <path d="M120 68 C148 70 180 96 194 134 C207 169 188 212 120 218 C52 212 33 169 46 134 C60 96 92 70 120 68 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- 彩虹尾迹 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#170A33" stroke-width="20">
+      <path d="M84 220 C66 240 58 260 38 288"/>
+      <path d="M100 226 C92 246 84 264 70 290"/>
+      <path d="M120 228 C120 250 112 270 104 290"/>
+      <path d="M140 226 C150 248 154 268 164 290"/>
+      <path d="M156 220 C176 240 190 260 204 288"/>
+      <path d="M170 212 C196 230 216 250 230 276"/>
+    </g>
+    <path d="M84 220 C66 240 58 260 38 288" stroke="#FF2D9B" stroke-width="12"/>
+    <path d="M100 226 C92 246 84 264 70 290" stroke="#FF7A1A" stroke-width="12"/>
+    <path d="M120 228 C120 250 112 270 104 290" stroke="#FFE600" stroke-width="12"/>
+    <path d="M140 226 C150 248 154 268 164 290" stroke="#B8FF1A" stroke-width="12"/>
+    <path d="M156 220 C176 240 190 260 204 288" stroke="#14E5FF" stroke-width="12"/>
+    <path d="M170 212 C196 230 216 250 230 276" stroke="#8A3BFF" stroke-width="12"/>
+  </g>
+
+  <!-- 船体阴影 -->
+  <ellipse cx="120" cy="196" rx="86" ry="46" fill="#170A33" opacity="0.3"/>
+
+  <!-- 充气船体 -->
+  <path d="M120 68 C148 70 180 96 194 134 C207 169 188 212 120 218 C52 212 33 169 46 134 C60 96 92 70 120 68 Z" fill="url(#hull)" stroke="#170A33" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#hullClip)">
+    <path d="M18 191 C56 214 88 218 120 218 C152 218 186 214 222 190 L222 232 L18 232 Z" fill="#D4147A"/>
+    <path d="M28 176 C64 201 92 205 120 205 C148 205 178 201 212 176" fill="none" stroke="#170A33" stroke-width="13"/>
+    <path d="M28 176 C64 201 92 205 120 205 C148 205 178 201 212 176" fill="none" stroke="#FFE600" stroke-width="7"/>
+  </g>
+  <path d="M120 68 C148 70 180 96 194 134 C207 169 188 212 120 218 C52 212 33 169 46 134 C60 96 92 70 120 68 Z" fill="none" stroke="#170A33" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- 船舱 -->
+  <ellipse cx="120" cy="168" rx="57" ry="33" fill="#170A33"/>
+  <ellipse cx="120" cy="166" rx="55" ry="31" fill="#6A1BFF"/>
+  <ellipse cx="120" cy="168" rx="45" ry="23" fill="#2A0A66"/>
+
+  <!-- 彩虹鬃毛（在头和身体后面） -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#170A33" stroke-width="21">
+      <path d="M132 78 C164 78 184 96 175 134"/>
+      <path d="M136 86 C170 94 188 114 181 148"/>
+      <path d="M138 94 C176 108 190 130 183 160"/>
+      <path d="M136 104 C168 120 182 142 175 168"/>
+      <path d="M134 114 C160 132 168 150 163 172"/>
+      <path d="M150 82 C182 84 206 100 207 126"/>
+    </g>
+    <path d="M132 78 C164 78 184 96 175 134" stroke="#FF2D9B" stroke-width="13"/>
+    <path d="M136 86 C170 94 188 114 181 148" stroke="#FF7A1A" stroke-width="13"/>
+    <path d="M138 94 C176 108 190 130 183 160" stroke="#FFE600" stroke-width="13"/>
+    <path d="M136 104 C168 120 182 142 175 168" stroke="#B8FF1A" stroke-width="13"/>
+    <path d="M134 114 C160 132 168 150 163 172" stroke="#14E5FF" stroke-width="13"/>
+    <path d="M150 82 C182 84 206 100 207 126" stroke="#8A3BFF" stroke-width="13"/>
+  </g>
+
+  <!-- 身体与围巾 -->
+  <path d="M94 190 C92 162 90 134 100 112 L140 112 C150 134 148 162 146 190 Z" fill="#FFF6E5" stroke="#170A33" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M84 171 C96 155 144 155 156 171 C157 191 143 201 120 201 C97 201 83 191 84 171 Z" fill="#14E5FF" stroke="#170A33" stroke-width="7"/>
+  <path d="M99 174 C110 165 130 165 141 174" fill="none" stroke="#FFFDF5" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 金链子 -->
+  <path d="M97 156 C106 170 134 170 143 156" fill="none" stroke="#170A33" stroke-width="11" stroke-linecap="round"/>
+  <path d="M97 156 C106 170 134 170 143 156" fill="none" stroke="#FFE600" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 9"/>
+  <circle cx="120" cy="167" r="8" fill="url(#gold)" stroke="#170A33" stroke-width="5"/>
+  <path d="M120 162 L122 166 L126 167 L123 170 L124 174 L120 172 L116 174 L117 170 L114 167 L118 166 Z" fill="#170A33"/>
+
+  <!-- 耳朵 -->
+  <path d="M90 91 C82 70 84 51 98 43 C110 51 112 70 107 89 Z" fill="#FFF6E5" stroke="#170A33" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M94 83 C90 69 91 59 98 53 C103 60 104 71 102 83 Z" fill="#FF8FC7"/>
+  <path d="M126 87 C125 61 133 44 147 42 C154 58 149 77 140 92 Z" fill="#FFF6E5" stroke="#170A33" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M132 81 C133 66 138 56 145 52 C148 62 144 74 139 83 Z" fill="#FF8FC7"/>
+
+  <!-- 头 -->
+  <path d="M78 121 C69 99 84 80 111 78 C135 76 151 91 150 113 C149 135 131 147 111 146 C95 145 83 137 78 121 Z" fill="#FFF6E5" stroke="#170A33" stroke-width="7" stroke-linejoin="round"/>
+  <!-- 口鼻 -->
+  <ellipse cx="72" cy="125" rx="27" ry="22" transform="rotate(-12 72 125)" fill="#FFE2C4" stroke="#170A33" stroke-width="7"/>
+  <ellipse cx="55" cy="115" rx="3.5" ry="5" transform="rotate(-18 55 115)" fill="#170A33"/>
+  <path d="M58 129 Q68 138 82 132" fill="none" stroke="#170A33" stroke-width="5" stroke-linecap="round"/>
+  <rect x="66" y="131" width="8" height="7" rx="1.5" transform="rotate(-12 70 134)" fill="#FFE600" stroke="#170A33" stroke-width="2.5"/>
+  <ellipse cx="95" cy="126" rx="11" ry="6" fill="#FF7AAE" opacity="0.55"/>
+
+  <!-- 独角 -->
+  <path d="M98 82 Q110 47 130 25 Q125 58 127 88 Z" fill="url(#gold)" stroke="#170A33" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M104 71 Q114 66 125 66" fill="none" stroke="#C77A00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M109 58 Q116 54 126 53" fill="none" stroke="#C77A00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M115 45 Q120 43 127 41" fill="none" stroke="#C77A00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M109 79 Q108 60 122 38" fill="none" stroke="#FFFBD0" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- 墨镜 -->
+  <g stroke-linejoin="round">
+    <path d="M89 107 L98 104" fill="none" stroke="#170A33" stroke-width="7" stroke-linecap="round"/>
+    <path d="M125 102 L143 97" fill="none" stroke="#170A33" stroke-width="7" stroke-linecap="round"/>
+    <rect x="67" y="99" width="25" height="21" rx="7" transform="rotate(-9 80 110)" fill="url(#visor)" stroke="#170A33" stroke-width="5"/>
+    <rect x="96" y="94" width="32" height="24" rx="8" transform="rotate(-9 112 106)" fill="url(#visor)" stroke="#170A33" stroke-width="5"/>
+    <path d="M72 111 L83 102" fill="none" stroke="#14E5FF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M102 105 L114 96" fill="none" stroke="#FF2D9B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M112 111 L122 103" fill="none" stroke="#FFE600" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 手臂 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M92 175 Q76 182 65 190" stroke="#170A33" stroke-width="21"/>
+    <path d="M92 175 Q76 182 65 190" stroke="#FFE600" stroke-width="13"/>
+    <path d="M148 175 Q164 182 175 190" stroke="#170A33" stroke-width="21"/>
+    <path d="M148 175 Q164 182 175 190" stroke="#FFE600" stroke-width="13"/>
+  </g>
+  <circle cx="63" cy="190" r="12" fill="#FFF6E5" stroke="#170A33" stroke-width="6"/>
+  <circle cx="177" cy="190" r="12" fill="#FFF6E5" stroke="#170A33" stroke-width="6"/>
+  <path d="M58 187 L63 193 M183 187 L177 193" fill="none" stroke="#170A33" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- 高贵闪光 -->
+  <g fill="#FFF9B0" stroke="#170A33" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M150 22 L156 34 L169 35 L159 43 L162 56 L150 49 L138 56 L141 43 L131 35 L144 34 Z"/>
+    <path d="M30 56 L34 64 L43 65 L36 70 L38 79 L30 74 L22 79 L24 70 L17 65 L26 64 Z"/>
+    <path d="M212 170 L215 177 L223 178 L217 183 L219 190 L212 186 L205 190 L207 183 L201 178 L209 177 Z" fill="#14E5FF"/>
+  </g>
+</svg>
